@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&family=Young+Serif&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&family=Young+Serif&display=swap');
+* {
+	margin: 0px;
+	border-radius: 0px;
+	padding: 0px;
+}
+body {
+	font-size: 16px;
+	font-family: 'Work Sans', sans-serif;
+	background-color: var(--brown-color);
+	/* font-family: "Young Serif", serif; */
+}
+:root {
+	--brown-color: hsl(14, 71%, 93%);
+	--Rose-color: hsl(332, 51%, 32%);
+	--dark-stone-color: hsl(24, 5%, 18%);
+	--light-stone-color: hsl(30, 10%, 34%);
+}
+section {
+	background-color: #ffffff;
+	margin: 10rem 10rem 10rem 10rem;
+	border-radius: 2rem;
+}
+.main-container {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding: 3rem 3rem 3rem 3rem;
+}
+.omelette-image {
+	width: 100%;
+	border-radius: 12px;
+	margin-bottom: 1rem;
+}
+.headline {
+	font-size: 2rem;
+	/* font-family: 'Work Sans', sans-serif; */
+	font-family: 'Young Serif', serif;
+	font-weight: 700;
+	color: var(--dark-stone-color);
+	margin-bottom: 1rem;
+}
+.omelette-detail {
+	font-family: 'Work Sans', sans-serif;
+	color: var(--light-stone-color);
+	margin-bottom: 2rem;
+	font-weight: 500;
+}
+.preparation-box {
+	background-color: hsl(330, 100%, 98%);
+	padding: 2rem;
+	border-radius: 12px;
+	margin-bottom: 2rem;
+}
+.omelette-prepare-time {
+	color: var(--Rose-color);
+	margin-bottom: 1rem;
+}
+.omelette-prepare-time-detail {
+	color: var(--light-stone-color);
+	line-height: 2rem;
+	padding-left: 1.2rem;
+}
+.ingredient-box {
+	margin-bottom: 2rem;
+}
+.omeletteingredients {
+	color: hsl(14, 45%, 36%);
+	margin-bottom: 1rem;
+	font-family: 'Young Serif', serif;
+}
+.omeletteingredients-list {
+	padding-left: 1.2rem;
+	line-height: 2rem;
+	color: var(--light-stone-color);
+	font-family: 'Work Sans', sans-serif;
+	font-weight: 500;
+}
+.omelette-instructions {
+	font-family: 'Young Serif', serif;
+	color: hsl(14, 45%, 36%);
+	margin-bottom: 1rem;
+}
+.omelette-instructions-list {
+	padding-left: 1.2rem;
+	line-height: 2;
+	margin-bottom: 2rem;
+	color: var(--light-stone-color);
+	font-family: 'Work Sans', sans-serif;
+	font-weight: 500;
+}
+.omelette-nutrition {
+	font-family: 'Young Serif', serif;
+	color: hsl(14, 45%, 36%);
+	margin-bottom: 1rem;
+}
+.omelette-nutrition-detail {
+	color: var(--light-stone-color);
+	font-family: 'Work Sans', sans-serif;
+	font-weight: 500;
+	margin-bottom: 2rem;
+}
+.omelette-nutrition-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 18px;
+	padding-left: 1rem;
+}
+td {
+	padding: 8px 0;
+	border-bottom: 1px solid #e7d3c7;
+}
+td:last-child {
+	color: hsl(14, 45%, 36%);
+}
